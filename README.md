@@ -11,7 +11,7 @@ Member of Technical Staff at **Microsoft** · previously Technical Support Engin
     <td width="50%" valign="top">
       <a href="https://irishopendata.ie"><img src="assets/cards/ireland-mcp-card.svg" alt="Ireland MCP website: Ask AI about Ireland, see the source, with a live server status panel" width="100%"></a>
       <h3>Ireland MCP</h3>
-      <p>A free, read-only MCP server that lets ChatGPT, Claude or Copilot answer questions from official Irish public data and cite the source.</p>
+      <p>A free, read-only MCP server that lets ChatGPT, Claude or Copilot answer from official Irish public data and cite the source.</p>
       <p><a href="https://irishopendata.ie">Demo</a> · <a href="https://github.com/c-mongan/ireland-mcp">Code</a> · <a href="assets/diagrams/ireland-mcp-light.png">Architecture</a></p>
     </td>
     <td width="50%" valign="top">
@@ -59,7 +59,7 @@ Member of Technical Staff at **Microsoft** · previously Technical Support Engin
     <td width="50%" valign="top">
       <a href="https://github.com/c-mongan/narrated-deck-studio#readme"><img src="assets/cards/deck-studio-card.svg" alt="Pipeline diagram: source folder to narrated deck through four human approvals, ending in checksummed deliverables" width="100%"></a>
       <h3>Narrated Deck Studio</h3>
-      <p>A local studio that turns a folder of source files into narrated PowerPoints and captioned videos, with four human approval steps.</p>
+      <p>A local studio that turns a folder of source files into narrated PowerPoints and captioned videos, with four human approvals.</p>
       <p><a href="https://github.com/c-mongan/narrated-deck-studio">Code</a> · <a href="https://github.com/c-mongan/narrated-deck-studio/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
     </td>
   </tr>

@@ -25,7 +25,7 @@ Member of Technical Staff at **Microsoft** · previously Technical Support Engin
     <td width="50%" valign="top">
       <a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo"><img src="assets/cards/support-triage-card.svg" alt="Excerpt of a recorded triage report for synthetic ticket SUP-1002: labelled confidence and an evidence table" width="100%"></a>
       <h3>Support Triage Agent</h3>
-      <p>A read-only plugin for Copilot CLI, Codex CLI and Claude Code that turns a support ticket into an evidence-graded triage report and a draft reply for a person to review.</p>
+      <p>A read-only plugin for Copilot CLI, Codex CLI and Claude Code that turns a support ticket into an evidence-graded triage report and a draft reply.</p>
       <p><a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo">Demo</a> · <a href="https://github.com/c-mongan/support-triage-agent-template">Code</a> · <a href="assets/diagrams/support-triage-light.png">Architecture</a></p>
     </td>
     <td width="50%" valign="top">

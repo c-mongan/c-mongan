@@ -23,10 +23,10 @@ Member of Technical Staff at **Microsoft** · previously Technical Support Engin
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo"><img src="assets/cards/support-triage-card.svg" alt="Excerpt of a recorded triage report for synthetic ticket SUP-1002: labelled confidence and an evidence table" width="100%"></a>
-      <h3>Support Triage Agent</h3>
-      <p>A read-only plugin for Copilot CLI, Codex CLI and Claude Code that turns a support ticket into an evidence-graded triage report and a draft reply.</p>
-      <p><a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo">Demo</a> · <a href="https://github.com/c-mongan/support-triage-agent-template">Code</a> · <a href="assets/diagrams/support-triage-light.png">Architecture</a></p>
+      <a href="https://github.com/c-mongan/ci-culprit-scout#readme"><img src="assets/cards/ci-culprit-scout-card.svg" alt="CI Culprit Scout benchmark: 87.6% accuracy on 89 proven CI failures across 27 open-source repos, compared with rules-only and retry-only policies" width="100%"></a>
+      <h3>CI Culprit Scout</h3>
+      <p>Classifies a failed CI run as a code break, flaky test, environment or infra problem, and finds the likely culprit commit. 87.6% on 89 proven failures.</p>
+      <p><a href="https://github.com/c-mongan/ci-culprit-scout#readme">Code</a> · <a href="https://github.com/c-mongan/ci-culprit-scout/blob/main/docs/canonical-benchmark.md">Benchmark</a> · <a href="https://github.com/c-mongan/ci-culprit-scout/blob/main/docs/diagrams/architecture.svg">Architecture</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://sligo-digital-twin.vercel.app/"><img src="assets/cards/sligo-viewer-card.svg" alt="Sligo Basin 3D viewer: satellite terrain with the stratigraphic column, site classification and layer controls" width="100%"></a>

@@ -23,39 +23,47 @@ Member of Technical Staff at **Microsoft** · previously Technical Support Engin
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/c-mongan/ci-culprit-scout#readme"><img src="assets/cards/ci-culprit-scout-card.svg" alt="CI Culprit Scout benchmark: 87.6% accuracy on 89 proven CI failures across 27 open-source repos, compared with rules-only and retry-only policies" width="100%"></a>
+      <h3>CI Culprit Scout</h3>
+      <p>Classifies a failed CI run as a code break, flaky test, environment or infra problem, and finds the likely culprit commit. 87.6% on 89 proven failures.</p>
+      <p><a href="https://github.com/c-mongan/ci-culprit-scout#readme">Code</a> · <a href="https://github.com/c-mongan/ci-culprit-scout/blob/main/docs/canonical-benchmark.md">Benchmark</a> · <a href="https://github.com/c-mongan/ci-culprit-scout/blob/main/docs/diagrams/architecture.svg">Architecture</a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo"><img src="assets/cards/support-triage-card.svg" alt="Excerpt of a recorded triage report for synthetic ticket SUP-1002: labelled confidence and an evidence table" width="100%"></a>
       <h3>Support Triage Agent</h3>
       <p>A read-only plugin for Copilot CLI, Codex CLI and Claude Code that turns a support ticket into an evidence-graded triage report and a draft reply.</p>
       <p><a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo">Demo</a> · <a href="https://github.com/c-mongan/support-triage-agent-template">Code</a> · <a href="assets/diagrams/support-triage-light.png">Architecture</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://sligo-digital-twin.vercel.app/"><img src="assets/cards/sligo-viewer-card.svg" alt="Sligo Basin 3D viewer: satellite terrain with the stratigraphic column, site classification and layer controls" width="100%"></a>
       <h3>Sligo Basin 3D Viewer</h3>
       <p>A Three.js viewer for an interpreted 3D geological model of the Sligo Basin, built from public Irish geoscience data.</p>
       <p><a href="https://sligo-digital-twin.vercel.app/">Demo</a> · <a href="https://github.com/c-mongan/sligo-geology-viewer">Code</a> · <a href="assets/diagrams/sligo-viewer-light.png">Architecture</a> · <a href="https://github.com/c-mongan/sligo-geology-viewer#data-and-attribution">Data sources</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/c-mongan/livekit-voice-studio#readme"><img src="assets/cards/voice-studio-card.svg" alt="LiveKit Voice Studio conversation screen with every pipeline stage set to run on this computer" width="100%"></a>
       <h3>LiveKit Voice Studio</h3>
       <p>A voice AI studio for Apple Silicon Macs that runs speech recognition, the model and the voice locally, or switches individual parts to cloud services.</p>
       <p><a href="https://github.com/c-mongan/livekit-voice-studio/releases/tag/portfolio-overview-2026-10-23">Video</a> · <a href="https://github.com/c-mongan/livekit-voice-studio">Code</a> · <a href="assets/diagrams/voice-studio-light.png">Architecture</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://c-mongan.github.io/effects-atlas/"><img src="assets/cards/effects-atlas-card.svg" alt="Effects Atlas collection page: search and filters above a grid of static effect previews" width="100%"></a>
       <h3>Effects Atlas</h3>
       <p>40 copyable React examples for websites: 28 visual effects and 12 practical recipes, each with a downloadable starter project.</p>
       <p><a href="https://c-mongan.github.io/effects-atlas/">Demo</a> · <a href="https://github.com/c-mongan/effects-atlas">Code</a> · <a href="https://c-mongan.github.io/effects-atlas/storybook/">Storybook</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/c-mongan/agent-systems-field-guide#readme"><img src="assets/cards/field-guide-card.svg" alt="Two diagrams from the guide: the spectrum from instructions to subagents, and what each primitive adds" width="100%"></a>
       <h3>Agent Systems Field Guide</h3>
       <p>A vendor-neutral guide with runnable labs for choosing between instructions, skills, tools, MCP, workflows and subagents.</p>
       <p><a href="https://github.com/c-mongan/agent-systems-field-guide#readme">Guide</a> · <a href="https://github.com/c-mongan/agent-systems-field-guide">Code</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/c-mongan/narrated-deck-studio#readme"><img src="assets/cards/deck-studio-card.svg" alt="Pipeline diagram: source folder to narrated deck through four human approvals, ending in checksummed deliverables" width="100%"></a>
       <h3>Narrated Deck Studio</h3>

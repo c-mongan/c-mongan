@@ -1,95 +1,73 @@
 # Conor Mongan
 
-I investigate difficult systems problems, explain them clearly, and build tools that make the next incident easier to solve.
+I build AI agents and developer tools that make production problems faster to find and fix.
 
 Member of Technical Staff at **Microsoft** · previously Technical Support Engineer II at **Datadog** · Dublin, Ireland
 
-## Open source contributions
-
-Merged into other people's projects.
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/abracadabra50/open-supermarkets">open-supermarkets</a> <sub>★ 132</sub></h3>
-      <p>CLI, MCP server and skills for the world's supermarkets, built for AI agents.</p>
-      <p>✅ <a href="https://github.com/abracadabra50/open-supermarkets/pull/25"><b>Add Lidl Ireland catalogue search</b></a><br>Anonymous Irish catalogue search through the CLI, HTTP API and MCP.</p>
-      <sub>Merged Nov 2026 · TypeScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/eyuansu62/LogDx">LogDx-CI</a></h3>
-      <p>A reproducible benchmark that asks whether CI log reduction keeps enough evidence for LLM root-cause diagnosis.</p>
-      <p>✅ <a href="https://github.com/eyuansu62/LogDx/pull/1"><b>Copilot backends, long-context coverage and a Drain3 baseline</b></a><br>New model backends and a classic log-parsing baseline to compare against.</p>
-      <sub>Merged Oct 2026 · Python</sub>
-    </td>
-  </tr>
-</table>
-
-## Selected projects
-
-Select a visual to open the project. Architecture links explain how each one works.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://irishopendata.ie"><img src="assets/cards/ireland-answer.svg" alt="Recorded Ireland MCP answer showing a historical CSO rent statistic and citations" width="100%"></a>
+      <a href="https://irishopendata.ie"><img src="assets/cards/ireland-mcp-card.svg" alt="Ireland MCP website: Ask AI about Ireland, see the source, with a live server status panel" width="100%"></a>
       <h3>Ireland MCP</h3>
-      <p>Get cited answers from Irish public data.</p>
+      <p>A free, read-only MCP server that lets ChatGPT, Claude or Copilot answer from official Irish public data and cite the source.</p>
       <p><a href="https://irishopendata.ie">Demo</a> · <a href="https://github.com/c-mongan/ireland-mcp">Code</a> · <a href="assets/diagrams/ireland-mcp-light.png">Architecture</a></p>
-      <sub>Recorded answer · historical data</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/c-mongan/copilot-cli-agentops-azure#readme"><img src="assets/cards/agentops-screen.svg" alt="AgentOps app: trace waterfall and denied tool call in a demo run" width="100%"></a>
+      <a href="https://github.com/c-mongan/copilot-cli-agentops-azure#quickstart"><img src="assets/cards/agentops-card.svg" alt="AgentOps run detail for a synthetic demo run: trace waterfall with a denied fetch call pinned" width="100%"></a>
       <h3>Copilot CLI AgentOps</h3>
-      <p>Inspect failed or slow calls in local AI-agent traces.</p>
-      <p><a href="https://github.com/c-mongan/copilot-cli-agentops-azure#readme">Demo</a> · <a href="https://github.com/c-mongan/copilot-cli-agentops-azure">Code</a> · <a href="assets/diagrams/agentops-light.png">Architecture</a></p>
-      <sub>Demo data · Azure optional</sub>
+      <p>Turns a local Copilot CLI session into a trace waterfall, so you can find the tool call that failed or ran slowly.</p>
+      <p><a href="https://github.com/c-mongan/copilot-cli-agentops-azure#quickstart">Demo</a> · <a href="https://github.com/c-mongan/copilot-cli-agentops-azure">Code</a> · <a href="assets/diagrams/agentops-light.png">Architecture</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo"><img src="assets/cards/triage-report.svg" alt="Recorded synthetic triage report excerpt showing confidence and code evidence" width="100%"></a>
+      <a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo"><img src="assets/cards/support-triage-card.svg" alt="Excerpt of a recorded triage report for synthetic ticket SUP-1002: labelled confidence and an evidence table" width="100%"></a>
       <h3>Support Triage Agent</h3>
-      <p>Investigate a support case and draft an evidence-graded reply.</p>
+      <p>A read-only plugin for Copilot CLI, Codex CLI and Claude Code that turns a support ticket into an evidence-graded triage report and a draft reply.</p>
       <p><a href="https://github.com/c-mongan/support-triage-agent-template/tree/main/docs/demo">Demo</a> · <a href="https://github.com/c-mongan/support-triage-agent-template">Code</a> · <a href="assets/diagrams/support-triage-light.png">Architecture</a></p>
-      <sub>Synthetic report excerpt · human review</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://sligo-digital-twin.vercel.app/"><img src="assets/cards/sligo-viewer.svg" alt="Sligo Basin 3D viewer with terrain, geological layers and source controls" width="100%"></a>
+      <a href="https://sligo-digital-twin.vercel.app/"><img src="assets/cards/sligo-viewer-card.svg" alt="Sligo Basin 3D viewer: satellite terrain with the stratigraphic column, site classification and layer controls" width="100%"></a>
       <h3>Sligo Basin 3D Viewer</h3>
-      <p>Explore an interpreted geological model built from public Irish geoscience data.</p>
+      <p>A Three.js viewer for an interpreted 3D geological model of the Sligo Basin, built from public Irish geoscience data.</p>
       <p><a href="https://sligo-digital-twin.vercel.app/">Demo</a> · <a href="https://github.com/c-mongan/sligo-geology-viewer">Code</a> · <a href="assets/diagrams/sligo-viewer-light.png">Architecture</a> · <a href="https://github.com/c-mongan/sligo-geology-viewer#data-and-attribution">Data sources</a></p>
-      <sub>Interpreted model · not an engineering assessment</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://c-mongan.github.io/effects-atlas/"><img src="assets/cards/effects-atlas.svg" alt="Effects Atlas gallery: hero gradient and a filterable grid of effect previews" width="100%"></a>
-      <h3>Effects Atlas</h3>
-      <p>Explore 40 React effects and recipes, then download a working starter.</p>
-      <p><a href="https://c-mongan.github.io/effects-atlas/">Demo</a> · <a href="https://github.com/c-mongan/effects-atlas">Code</a> · <a href="https://c-mongan.github.io/effects-atlas/storybook/">Storybook</a></p>
-      <sub>Interactive gallery</sub>
+      <a href="https://github.com/c-mongan/livekit-voice-studio#readme"><img src="assets/cards/voice-studio-card.svg" alt="LiveKit Voice Studio conversation screen with every pipeline stage set to run on this computer" width="100%"></a>
+      <h3>LiveKit Voice Studio</h3>
+      <p>A voice AI studio for Apple Silicon Macs that runs speech recognition, the model and the voice locally, or switches individual parts to cloud services.</p>
+      <p><a href="https://github.com/c-mongan/livekit-voice-studio/releases/tag/portfolio-overview-2026-10-23">Video</a> · <a href="https://github.com/c-mongan/livekit-voice-studio">Code</a> · <a href="assets/diagrams/voice-studio-light.png">Architecture</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/c-mongan/livekit-voice-studio"><img src="assets/cards/voice-studio.svg" alt="Voice Studio app: conversation panel with local speech setup" width="100%"></a>
-      <h3>LiveKit Voice Studio</h3>
-      <p>Talk to AI with local speech and a choice of reasoning providers.</p>
-      <p><a href="https://github.com/c-mongan/livekit-voice-studio/blob/main/docs/demo.md">Walkthrough</a> · <a href="https://github.com/c-mongan/livekit-voice-studio">Code</a> · <a href="assets/diagrams/voice-studio-light.png">Architecture</a></p>
-      <sub>Development preview · Apple Silicon</sub>
+      <a href="https://c-mongan.github.io/effects-atlas/"><img src="assets/cards/effects-atlas-card.svg" alt="Effects Atlas collection page: search and filters above a grid of static effect previews" width="100%"></a>
+      <h3>Effects Atlas</h3>
+      <p>40 copyable React examples for websites: 28 visual effects and 12 practical recipes, each with a downloadable starter project.</p>
+      <p><a href="https://c-mongan.github.io/effects-atlas/">Demo</a> · <a href="https://github.com/c-mongan/effects-atlas">Code</a> · <a href="https://c-mongan.github.io/effects-atlas/storybook/">Storybook</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/c-mongan/agent-systems-field-guide#readme"><img src="assets/cards/field-guide-card.svg" alt="Two diagrams from the guide: the spectrum from instructions to subagents, and what each primitive adds" width="100%"></a>
+      <h3>Agent Systems Field Guide</h3>
+      <p>A vendor-neutral guide with runnable labs for choosing between instructions, skills, tools, MCP, workflows and subagents.</p>
+      <p><a href="https://github.com/c-mongan/agent-systems-field-guide#readme">Guide</a> · <a href="https://github.com/c-mongan/agent-systems-field-guide">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/c-mongan/narrated-deck-studio#readme"><img src="assets/cards/deck-studio-card.svg" alt="Pipeline diagram: source folder to narrated deck through four human approvals, ending in checksummed deliverables" width="100%"></a>
+      <h3>Narrated Deck Studio</h3>
+      <p>A local studio that turns a folder of source files into narrated PowerPoints and captioned videos, with four human approvals.</p>
+      <p><a href="https://github.com/c-mongan/narrated-deck-studio">Code</a> · <a href="https://github.com/c-mongan/narrated-deck-studio/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
     </td>
   </tr>
 </table>
 
-[Editable diagrams and visual credits](docs/diagrams.md)
+## Tools
 
-**More projects:** [Narrated Deck Studio](https://github.com/c-mongan/narrated-deck-studio) — reviewed presentations, narration and captions; in development.
+**Observability:** Datadog, OpenTelemetry, Azure Monitor, KQL<br>
+**Build:** TypeScript, Python, Azure Functions, GitHub Actions, MCP, Agent Skills
 
-## Tools and contact
-
-**Observability:** OpenTelemetry, Azure Monitor, KQL, Datadog
-
-**Build:** TypeScript, Python, Azure Functions, GitHub Actions, MCP and Agent Skills
-
-[Agent Systems Field Guide](https://github.com/c-mongan/agent-systems-field-guide) · [Safe Storage Optimizer](https://github.com/c-mongan/safe-storage-optimizer) · [LinkedIn](https://www.linkedin.com/in/conor-mongan/)
-
-<sub>Independent personal projects. Project documentation records tested scope and release limitations.</sub>
+[LinkedIn](https://www.linkedin.com/in/conor-mongan/) · [Diagram sources](docs/diagrams.md)

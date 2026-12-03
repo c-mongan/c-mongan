@@ -38,17 +38,27 @@ Checked on 21 October 2026:
 - Voice Studio names LiveKit, NVIDIA, OpenAI, GitHub and Qwen in text only, with no logos and no affiliation implied. Blue follows the existing portfolio system, which is close to the studio's cobalt token in `web/DESIGN.md`.
 - Other illustrations and line icons are original native Draw.io geometry created for this profile. They are not copied publisher logos.
 
-The detailed diagrams cover five of the six projects shown: AgentOps, Ireland MCP, Support Triage, Sligo Basin 3D Viewer and LiveKit Voice Studio. Effects Atlas is explained by its live gallery instead.
+The detailed diagrams cover five of the eight projects shown: AgentOps, Ireland MCP, Support Triage, Sligo Basin 3D Viewer and LiveKit Voice Studio. Effects Atlas is explained by its live gallery, and Narrated Deck Studio links to the architecture page in its own repository.
 
-## Screenshot-led project grid
+## Project cards
 
-The grid uses consistent 16:9 frames. Screenshots are embedded intact in SVG files and cropped only by the display frame. Detailed Draw.io diagrams remain linked separately.
+The profile grid shows eight cards in `assets/cards/`. Every card is a 1280×720 (16:9) SVG with the same backdrop and window frame, so the set reads as one system on GitHub's light and dark themes. The backdrop is a CSS gradient. No card contains a mocked-up product screen.
 
-- AgentOps: [run-detail screen](https://github.com/c-mongan/copilot-cli-agentops-azure/blob/main/docs/images/ui-run-detail-dark.png), showing a demo run with a denied call. Demo timings and costs are not production performance claims.
-- Ireland MCP: [recorded answer poster](https://github.com/c-mongan/ireland-mcp/blob/main/web/media/chatgpt-demo-poster.jpg). The image contains its historical period, retrieval date, CSO source and CC BY 4.0 attribution.
-- Support Triage: a reformatted excerpt from the [recorded Copilot report for synthetic case SUP-1002](https://github.com/c-mongan/support-triage-agent-template/blob/main/docs/demo/copilot/reports/20261007-233738-SUP-1002-triage.md). Confidence and evidence text are quoted from that report. This is a report excerpt, not a product UI screenshot.
-- Sligo: [overview screenshot](https://github.com/c-mongan/sligo-geology-viewer/blob/main/docs/assets/overview.png). Contains public Irish geoscience data; see the project's [data attribution](https://github.com/c-mongan/sligo-geology-viewer#data-and-attribution). Geological surfaces and risk context are interpretations, not certified engineering assessments.
-- Effects Atlas: [gallery screenshot](https://github.com/c-mongan/effects-atlas/blob/main/docs/screenshots/gallery.jpg).
-- LiveKit Voice Studio: [local studio screenshot](https://github.com/c-mongan/livekit-voice-studio/blob/main/docs/studio-local.jpg).
+Captured on 3 December 2026:
 
-Narrated Deck Studio remains linked under More projects. Earlier cover versions remain recoverable in Git history.
+- **Ireland MCP:** the live site at [irishopendata.ie](https://irishopendata.ie), top of the home page.
+- **Copilot CLI AgentOps:** the real local UI started with `node scripts/start-ui-demo.js`, showing the run `synthetic-demo-permission-denied` with the denied `fetch` call pinned. The data is generated sample data. Its timings and costs are not production measurements.
+- **Sligo Basin 3D Viewer:** the live viewer at [sligo-digital-twin.vercel.app](https://sligo-digital-twin.vercel.app/), Overview mode. Contains public Irish geoscience data; see the project's [data attribution](https://github.com/c-mongan/sligo-geology-viewer#data-and-attribution). Geological surfaces and risk context are interpretations, not certified engineering assessments.
+- **Effects Atlas:** the live gallery at [c-mongan.github.io/effects-atlas](https://c-mongan.github.io/effects-atlas/), collection section.
+
+Taken from the project repositories:
+
+- **LiveKit Voice Studio:** [`docs/studio-reply.jpg`](https://github.com/c-mongan/livekit-voice-studio/blob/main/docs/studio-reply.jpg), a screenshot of the studio running locally with a typed exchange. The image is cropped at the bottom by the frame.
+- **Agent Systems Field Guide:** two of the guide's own diagrams, [`hero.svg`](https://github.com/c-mongan/agent-systems-field-guide/blob/main/diagrams/hero.svg) and [`primitive-map.svg`](https://github.com/c-mongan/agent-systems-field-guide/blob/main/diagrams/primitive-map.svg), in their dark colour scheme.
+
+Drawn for the profile:
+
+- **Support Triage Agent:** a typeset excerpt of the [recorded Copilot report for synthetic case SUP-1002](https://github.com/c-mongan/support-triage-agent-template/blob/main/docs/demo/copilot/reports/20261007-233738-SUP-1002-triage.md). The title, confidence label and five evidence rows are quoted from that report, with long findings shortened and source paths abbreviated. This is a report excerpt, not a product screen. The plugin runs in a terminal and has no interface of its own.
+- **Narrated Deck Studio:** a pipeline diagram drawn from the project's [architecture page](https://github.com/c-mongan/narrated-deck-studio/blob/main/docs/ARCHITECTURE.md): four stages, four human approvals and the deliverables. This is a diagram, not a product screen.
+
+Earlier card versions remain recoverable in Git history.

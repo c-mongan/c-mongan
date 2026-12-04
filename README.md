@@ -4,7 +4,15 @@ I build AI agents and developer tools that make production problems faster to fi
 
 Member of Technical Staff at **Microsoft** · previously Technical Support Engineer II at **Datadog** · Dublin, Ireland
 
-## Projects
+## Selected work
+
+- **[CI Culprit Scout](https://github.com/c-mongan/ci-culprit-scout)**: Investigates failed CI runs using workflow history. The history-aware policy classified 78 of 89 cases correctly in a [documented benchmark](https://github.com/c-mongan/ci-culprit-scout/blob/main/docs/canonical-benchmark.md), versus 30 for rules alone.
+- **[Copilot CLI AgentOps](https://github.com/c-mongan/copilot-cli-agentops-azure#quickstart)**: Traces local agent runs so you can see which tool call failed or took too long. The synthetic demo runs locally without an Azure account.
+- **[Ireland MCP](https://github.com/c-mongan/ireland-mcp)**: Answers questions from official Irish public data and cites the sources so you can check the answer yourself.
+
+**Open-source contribution:** [LogDx PR #1](https://github.com/eyuansu62/LogDx/pull/1) added model-pinned Copilot backends, long-context evaluation, and a Drain3 baseline to an upstream CI diagnosis study.
+
+## Project gallery
 
 <table>
   <tr>
@@ -25,7 +33,7 @@ Member of Technical Staff at **Microsoft** · previously Technical Support Engin
     <td width="50%" valign="top">
       <a href="https://github.com/c-mongan/ci-culprit-scout#readme"><img src="assets/cards/ci-culprit-scout-card.svg" alt="CI Culprit Scout benchmark: 87.6% accuracy on 89 proven CI failures across 27 open-source repos, compared with rules-only and retry-only policies" width="100%"></a>
       <h3>CI Culprit Scout</h3>
-      <p>Classifies a failed CI run as a code break, flaky test, environment or infra problem, and finds the likely culprit commit. 87.6% on 89 proven failures.</p>
+      <p>Classifies failed CI runs using recent workflow history and can suggest a likely culprit commit. The classification benchmark scored 78 of 89 documented cases.</p>
       <p><a href="https://github.com/c-mongan/ci-culprit-scout#readme">Code</a> · <a href="https://github.com/c-mongan/ci-culprit-scout/blob/main/docs/canonical-benchmark.md">Benchmark</a> · <a href="https://github.com/c-mongan/ci-culprit-scout/blob/main/docs/diagrams/architecture.svg">Architecture</a></p>
     </td>
     <td width="50%" valign="top">
